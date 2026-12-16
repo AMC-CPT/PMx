@@ -114,6 +114,23 @@ Apart from that one exception there are no data from a real project here. The
 failure cases in the book are reconstructions, and everything here is either
 public or simulated.
 
+## Where to buy the book
+
+English edition:
+
+| Format | ISBN | Bookstore |
+|---|---|---|
+| Paperback | 979-11-222587-9-0 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) |
+| Hardcover | 979-11-222955-6-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/hardcover/product-yv6pgr5.html) |
+
+Korean edition:
+
+| Format | ISBN | Bookstore | Also at |
+|---|---|---|---|
+| E-book (PDF) | 979-11-222412-5-9 | [Upaper](https://acct.upaper.kr/content/1227387) |  |
+| Paperback | 979-11-222412-8-0 | [Bookk](https://bookk.co.kr/bookStore/6ae06e0b0f224321fe904bac) | [Kyobo](https://product.kyobobook.co.kr/detail/S000222034371), [YES24](https://www.yes24.com/product/goods/199841288), [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406636606) |
+| Hardcover | 979-11-222955-3-5 | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982672) |  |
+
 ## Copyright and license
 
 The copyright in the text of the book belongs to the author and the publisher,

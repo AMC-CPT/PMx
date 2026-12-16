@@ -99,6 +99,23 @@ Rscript R/boot.R 200           # 14장의 bootstrap
 실제 과제의 자료는 위의 한 예외를 빼면 없다. 책의 실패 사례는 재구성한 것이고, 여기 있는 것은
 전부 공개 자료이거나 모의 자료다.
 
+## 책의 판매처
+
+한글판
+
+| 형식 | ISBN | 판매처 | 다른 판매처 |
+|---|---|---|---|
+| 전자책(PDF) | 979-11-222412-5-9 | [유페이퍼](https://acct.upaper.kr/content/1227387) |  |
+| 종이책 | 979-11-222412-8-0 | [부크크](https://bookk.co.kr/bookStore/6ae06e0b0f224321fe904bac) | [교보문고](https://product.kyobobook.co.kr/detail/S000222034371), [YES24](https://www.yes24.com/product/goods/199841288), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406636606) |
+| 양장본 | 979-11-222955-3-5 | [교보문고](https://product.kyobobook.co.kr/detail/S000221982672) |  |
+
+영문판
+
+| 형식 | ISBN | 판매처 |
+|---|---|---|
+| 종이책(paperback) | 979-11-222587-9-0 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) |
+| 양장본(hardcover) | 979-11-222955-6-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/hardcover/product-yv6pgr5.html) |
+
 ## 저작권과 라이선스
 
 책 본문의 저작권은 저자와 출판사에 있고 여기에는 본문이 없다. 이 저장소의 코드, 제어파일,
