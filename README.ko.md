@@ -113,6 +113,7 @@ Rscript R/boot.R 200           # 14장의 bootstrap
 
 | 형식 | ISBN | 판매처 |
 |---|---|---|
+| 전자책(Kindle) | 979-11-222587-6-9 | [Amazon](https://www.amazon.com/dp/B0HR3DDCTQ) |
 | 종이책(paperback) | 979-11-222587-9-0 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) |
 | 양장본(hardcover) | 979-11-222955-6-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/hardcover/product-yv6pgr5.html) |
 

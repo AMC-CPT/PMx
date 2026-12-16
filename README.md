@@ -120,6 +120,7 @@ English edition:
 
 | Format | ISBN | Bookstore |
 |---|---|---|
+| E-book (Kindle) | 979-11-222587-6-9 | [Amazon](https://www.amazon.com/dp/B0HR3DDCTQ) |
 | Paperback | 979-11-222587-9-0 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) |
 | Hardcover | 979-11-222955-6-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/hardcover/product-yv6pgr5.html) |
 
