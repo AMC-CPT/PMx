@@ -1,0 +1,14 @@
+name = "PMxCompanion"
+version = "0.1.0"
+defaultTargets = ["PMx"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "TextbookProofs"
+git = "https://github.com/AMC-CPT/Lean.git"
+rev = "5812d6e5039ddcb79daf1275c6e63e57c01bfc1d"
+
+[[lean_lib]]
+name = "PMx"

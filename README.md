@@ -21,6 +21,8 @@ the data are not language-bound at all.
 > here, though, so the R code runs without a license and the numbers in the
 > book can be checked.
 
+**[Proofs in Lean 4](Lean/README.md)** lists the selected equations and theorems by chapter and shows how to check them locally.
+
 ## There is one rule
 
 | | With what | What it needs |
