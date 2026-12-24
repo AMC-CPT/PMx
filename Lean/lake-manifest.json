@@ -7,10 +7,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "5812d6e5039ddcb79daf1275c6e63e57c01bfc1d",
+      "rev": "7cd978cf9fb96d4bd196402e87c836b3452c4e54",
       "name": "TextbookProofs",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "5812d6e5039ddcb79daf1275c6e63e57c01bfc1d",
+      "inputRev": "7cd978cf9fb96d4bd196402e87c836b3452c4e54",
       "inherited": false,
       "configFile": "lakefile.toml"
     },

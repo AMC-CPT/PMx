@@ -8,7 +8,7 @@ warningAsError = true
 [[require]]
 name = "TextbookProofs"
 git = "https://github.com/AMC-CPT/Lean.git"
-rev = "5812d6e5039ddcb79daf1275c6e63e57c01bfc1d"
+rev = "7cd978cf9fb96d4bd196402e87c836b3452c4e54"
 
 [[lean_lib]]
 name = "PMx"

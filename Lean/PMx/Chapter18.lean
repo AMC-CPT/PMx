@@ -9,5 +9,8 @@ namespace PMx.Chapter18
 alias turnover := Series.turnover
 alias turnover_baseline := Series.turnover_baseline
 
+/- 18.1 · Turnover solution under constant concentration / 일정한 농도에서 생성·소실 모형의 해 -/
+alias turnover_constant := Series.turnover_constant
+
 end PMx.Chapter18
 end

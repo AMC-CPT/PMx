@@ -11,6 +11,11 @@ alias individual_positive := Series.individual_positive
 alias proportional_error := Series.proportional_error
 alias combined_error := Series.combined_error
 
+/- 8.4, 8.9–8.10 · Marginal likelihood and significant digits for nonzero relative error / 주변가능도와 0이 아닌 상대오차의 유효숫자 -/
+alias marginal_likelihood := Series.marginal_likelihood
+alias significant_digits := Series.significant_digits
+alias iteration_digits := Series.iteration_digits
+
 /- 8.5–8.8 · Concentration and rate sensitivities, with mixed derivatives under C² smoothness / 농도와 속도 민감도, C² 가정에서 혼합미분 교환 -/
 alias concentration_sensitivity := Series.concentration_sensitivity
 alias bateman_solution := Series.bateman_solution
