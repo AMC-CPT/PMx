@@ -37,7 +37,7 @@ Printed:
 
 ```math
 O_i=q_i(\hat{\boldsymbol{\eta}}_i)+\log|\boldsymbol{\Omega}|
-+\log\bigl|\boldsymbol{\Omega}^{-1}+\mathbf{G}_i^{\mathsf T}\operatorname{diag}(V_i)^{-1}\mathbf{G}_i\bigr|
++\log\bigl|\boldsymbol{\Omega}^{-1}+\mathbf{G}_i^{\mathsf T}\mathrm{diag}(V_i)^{-1}\mathbf{G}_i\bigr|
 ```
 
 Correct:
