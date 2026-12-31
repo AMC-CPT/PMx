@@ -23,6 +23,8 @@ the data are not language-bound at all.
 
 **[Proofs in Lean 4](Lean/README.md)** lists the selected equations and theorems by chapter and shows how to check them locally.
 
+**[Errata for the first edition](Errata/1st-edition/README.md)** gives the corrections to the first edition (Chapter 8: the curvature term of FOCE-I and the Laplacian; Chapter 11: the linearization used by CWRES).
+
 ## There is one rule
 
 | | With what | What it needs |
@@ -53,6 +55,7 @@ figures/              frozen figures
 En/                   the same for the English edition (see below)
 docker/               the Dockerfile and the commands of Ch 15
 Ref/growth/dataset/   the tumor volume data published by Benzekry et al. (Ch 19)
+Errata/1st-edition/   the errata of the first edition
 ```
 
 ### `En/`: the English edition

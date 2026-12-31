@@ -17,6 +17,8 @@ companion 저장소다. 책에 실린 **모든 숫자와 그림을 독자가 다
 
 **[Lean 4로 검증한 수식과 정리](Lean/README.ko.md)** 에서 장별 증명과 직접 실행하는 방법을 볼 수 있습니다.
 
+**[1판 정오표](Errata/1st-edition/README.ko.md)** 에 1판의 수정 사항(8장: FOCE-I 와 Laplacian 의 곡률 항, 11장: CWRES 가 사용하는 선형화)이 있다.
+
 ## 규칙은 하나다
 
 | | 무엇으로 | 필요한 것 |
@@ -47,6 +49,7 @@ figures/              얼린 그림
 En/                   영문판의 같은 것 (아래)
 docker/               15장의 Dockerfile 과 명령 모음
 Ref/growth/dataset/   Benzekry 등이 공개한 종양 부피 자료 (19장)
+Errata/1st-edition/   1판 정오표
 ```
 
 ### `En/`: 영문판
